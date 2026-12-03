@@ -7,7 +7,7 @@ const portrait = 'https://shrug-person-78902957.figma.site/_components/v2/d24c01
 const photos = [
   'photo-1618005182384-a83a8bd57fbe', 'photo-1634017839464-5c339ebe3cb4', 'photo-1634986666676-ec8fd927c23d',
   'photo-1635776062127-d379bfcba9f8', 'photo-1642104704074-907c0698cbd9', 'photo-1618172193763-c511deb635ca',
-  'photo-1618556450994-a6a128ef0d9d', 'photo-1643123510655-458ac4d2e7fb', 'photo-1639803936518-7d79a2e47b1a',
+  'photo-1618556450994-a6a128ef0d9d', 'photo-1604076913837-52ab5629fba9', 'photo-1618005198919-d3d4b5a92ead',
 ].map((id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=1400&q=85`)
 const work = [
   { id: '01', name: 'Offbeat Objects', category: 'Client · Product world', year: '2025', images: photos.slice(0, 3) },
