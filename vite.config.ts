@@ -10,10 +10,12 @@ export default defineConfig({
     host: '0.0.0.0',
     port: renderPort || 5173,
     strictPort: Boolean(renderPort),
+    allowedHosts: ['funngro-portfolio-redesign-sample.onrender.com'],
   },
   preview: {
     host: '0.0.0.0',
     port: renderPort || 4173,
     strictPort: Boolean(renderPort),
+    allowedHosts: ['funngro-portfolio-redesign-sample.onrender.com'],
   },
 })
