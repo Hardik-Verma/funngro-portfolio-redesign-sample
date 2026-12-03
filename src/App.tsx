@@ -77,7 +77,7 @@ function Marquee() {
 function Character({ char, progress, index, length }: { char: string; progress: MotionValue<number>; index: number; length: number }) {
   const start = index / length
   const opacity = useTransform(progress, [start, Math.min(1, start + .045)], [.2, 1])
-  return <span className="char-wrap"><span aria-hidden="true">{char === ' ' ? '\u00a0' : char}</span><motion.span className="char-animated" style={{ opacity }} aria-hidden="true">{char === ' ' ? '\u00a0' : char}</motion.span></span>
+  return <span className="char-wrap"><span aria-hidden="true">{char}</span><motion.span className="char-animated" style={{ opacity }} aria-hidden="true">{char}</motion.span></span>
 }
 
 function AnimatedText({ text }: { text: string }) {
